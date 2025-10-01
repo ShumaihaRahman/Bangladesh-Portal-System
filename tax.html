@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculate Your Payable Tax</title>
+    <link rel="stylesheet" href="https://cdn.tailwindcss.com">
+    <script>
+        let calculatedTax = 0; // Variable to store the calculated tax
+
+        function calculateTax() {
+            const taxType = document.querySelector('input[name="tax_type"]:checked').value;
+            let amount = parseFloat(document.getElementById('amount').value);
+            let taxRate;
+
+            if (isNaN(amount) || amount <= 0) {
+                alert("Please enter a valid amount.");
+                return;
+            }
+
+            if (taxType === 'income') {
+                taxRate = 0.10; // Example fixed rate for income tax
+                calculatedTax = amount * taxRate;
+                alert(`Your Income Tax is: BDT ${calculatedTax}`);
+            } else if (taxType === 'property') {
+                taxRate = 0.05; // Example fixed rate for property tax
+                calculatedTax = amount * taxRate;
+                alert(`Your Property Tax is: BDT ${calculatedTax}`);
+            } else if (taxType === 'sales') {
+                taxRate = 0.15; // Example fixed rate for sales tax
+                calculatedTax = amount * taxRate;
+                alert(`Your Sales Tax is: BDT ${calculatedTax}`);
+            }
+
+            // Show payment options after calculation
+            document.getElementById('paymentOptions').style.display = 'block';
+        }
+
+        function proceedToPayment() {
+            // Redirect to payment page
+            window.location.href = 'Payments%20.html';
+        }
+
+        function checkPaymentStatus() {
+            // Redirect to payment ID check page
+            window.location.href = 'http://localhost/php/check_statuspay.php';
+        }
+    </script>
+</head>
+<body class="bg-gray-100">
+    <div class="container mx-auto p-4">
+        <h1 class="text-3xl font-bold text-center">Calculate Your Payable Tax</h1>
+
+        <div class="mt-8">
+            <h2 class="text-2xl font-semibold">Select Tax Type</h2>
+            <form>
+                <div>
+                    <input type="radio" id="income" name="tax_type" value="income" checked>
+                    <label for="income">Income Tax</label>
+                </div>
+                <div>
+                    <input type="radio" id="property" name="tax_type" value="property">
+                    <label for="property">Property Tax</label>
+                </div>
+                <div>
+                    <input type="radio" id="sales" name="tax_type" value="sales">
+                    <label for="sales">Sales Tax</label>
+                </div>
+                <div class="mt-4">
+                    <label for="amount" class="block">Enter Amount:</label>
+                    <input type="number" id="amount" class="border border-gray-300 rounded-md p-2 w-full" placeholder="Enter amount" required>
+                </div>
+                <button type="button" onclick="calculateTax()" class="mt-4 w-full bg-blue-500 text-white font-bold py-2 rounded">Calculate Tax</button>
+            </form>
+        </div>
+
+        <!-- Payment Options Section -->
+        <div id="paymentOptions" class="mt-8" style="display: none;">
+            <h2 class="text-2xl font-semibold">Next Steps</h2>
+            <p class="mt-2">You can proceed with the following options:</p>
+            <button onclick="proceedToPayment()" class="mt-4 w-full bg-green-500 text-white font-bold py-2 rounded">Proceed to Payment</button>
+            <button onclick="checkPaymentStatus()" class="mt-4 w-full bg-yellow-500 text-white font-bold py-2 rounded">Check Payment Status</button>
+        </div>
+    </div>
+</body>
+</html>

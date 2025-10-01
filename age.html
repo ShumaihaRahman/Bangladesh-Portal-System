@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NID Eligibility Check</title>
+    <style>
+        .dark-green {
+            color: darkgreen;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .success {
+            color: rgb(34, 110, 32);
+            display: none;
+        }
+        .warning {
+            color: red;
+            display: none;
+        }
+        .link {
+            margin-top: 10px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="dark-green">Check if you are eligible for NID registration!!</h1>      
+        <div class="form-group">
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+        </div>
+        <br>
+        <button id="checkAgeButton">Check Age</button>
+        <p id="successMessage" class="success">Congratulations! You're eligible for NID registration. Click below to start your NID registration process.</p>
+        <p id="ageWarning" class="warning">Warning: Not eligible for NID registration.</p>
+        <a id="registrationLink" class="link" href="registration.html">Go to Registration</a>
+        <a id="nidLink" class="link" href="nid.html">NID Information</a>
+        <a id="homeLink" class="link" href="homepage.html">Home</a>
+    </div>
+
+    <script>
+        document.getElementById('checkAgeButton').addEventListener('click', function() {
+            const dobInput = document.getElementById('dob').value;
+            const successMessage = document.getElementById('successMessage'); // Corrected ID
+            const ageWarning = document.getElementById('ageWarning');
+            const registrationLink = document.getElementById('registrationLink');
+            const nidLink = document.getElementById('nidLink');
+            const homeLink = document.getElementById('homeLink');
+
+            if (dobInput) {
+                const dob = new Date(dobInput);
+                const today = new Date();
+                let age = today.getFullYear() - dob.getFullYear();
+                const monthDifference = today.getMonth() - dob.getMonth();
+
+                // Adjust age if the birthday hasn't occurred yet this year
+                if (monthDifference < 0 || (monthDifference === 0 && today.getDate() < dob.getDate())) {
+                    age--;
+                }
+
+                // Check if age is less than 18
+                if (age < 18) {
+                    successMessage.style.display = "none"; 
+                    ageWarning.style.display = "block"; 
+                    registrationLink.style.display = "none"; 
+                    nidLink.style.display = "block"; 
+                    homeLink.style.display = "block"; 
+                } else {
+                    successMessage.style.display = "block"; 
+                    ageWarning.style.display = "none"; 
+                    registrationLink.style.display = "block"; 
+                    nidLink.style.display = "none"; 
+                    homeLink.style.display = "none"; 
+                }
+            } else {
+                successMessage.style.display = "none"; 
+                ageWarning.style.display = "none"; 
+                registrationLink.style.display = "none"; 
+                nidLink.style.display = "none"; 
+                homeLink.style.display = "none"; 
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        .main-content {
+            padding: 20px;
+        }
+
+        .hero-article-section {
+            margin-bottom: 40px;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .hero-content h1 {
+            color: rgb(6, 45, 97);
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* Changed to 3 columns */
+            gap: 10px; /* Space between boxes */
+            padding: 20px;
+        }
+
+        .grid-item {
+            background-color: #f9f9f9; /* Light background */
+            border-radius: 8px; /* Rounded corners */
+            overflow: hidden; /* To prevent overflow of images */
+            transition: transform 0.3s ease; /* Smooth transition for hover */
+            text-align: center; /* Center the text */
+            height: 180px; /* Height for the box */
+            position: relative; /* Positioning for the image */
+        }
+
+        .grid-item .image-container {
+            height: 70%; /* Height for the image container */
+            background-size: cover; /* Cover the entire area */
+            background-position: center; /* Center the image */
+            background-repeat: no-repeat; /* Prevent image repetition */
+        }
+
+        .grid-item h3 {
+            padding: 5px; /* Space around the text */
+            margin: 0; /* Remove default margin */
+            background-color: #ffffff; /* White background for the name compartment */
+            border-top: 1px solid #ddd; /* Optional border */
+        }
+
+        .grid-item p {
+            margin: 5px 0; /* Margin for description */
+            font-size: 14px; /* Font size for description */
+            color: #555; /* Color for description text */
+        }
+
+        .grid-item:hover {
+            transform: scale(1.05); /* Scale up on hover */
+        }
+    </style>
+</head>
+<body>
+
+<main class="main-content">
+    <div class="container">
+        <section class="hero-article-section">
+            <section class="hero">
+                <div class="hero-content">
+                    <h1>Services</h1>
+                    <p>Discover all Services in Bangladesh National Portal</p>
+                    <br>
+                    <a href="homepage.html" class="btn">HOMEPAGE</a>
+                    <br>
+                    <a href="http://localhost/php/view_finance.php" class="btn">VIEW SERVICES</a>
+                </div>
+            </section>
+
+            <section class="article-section">
+                <section class="grid-container">
+                    <!-- Create 12 boxes -->
+                    <article class="grid-item">
+                        <a href="NID.html">
+                            <div class="image-container" style="background-image: url('NID.jpg');"></div>
+                            <h3>NID</h3>
+                            <p>National ID services for citizens.</p>
+                        </a>
+                    </article>
+                    <article class="grid-item">
+                        <a href="Health.html">
+                            <div class="image-container" style="background-image: url('Health.png');"></div>
+                            <h3>Health</h3>
+                            <p>Access to health services and information.</p>
+                        </a>
+                    </article>
+                    <article class="grid-item">
+                        <a href="Finance and Taxation.html">
+                            <div class="image-container" style="background-image: url('Finance.png');"></div>
+                            <h3>Finance & Taxation</h3>
+                            <p>Financial services and tax information.</p>
+                        </a>
+                    </article>
+                    <article class="grid-item">
+                        <a href="Government JOB.html">
+                            <div class="image-container" style="background-image: url('jobs.png');"></div>
+                            <h3>Government Jobs</h3>
+                            <p>Find government job opportunities.</p>
+                        </a>
+                    </article>
+                    <article class="grid-item">
+                        <a href="Payments.html">
+                            <div class="image-container" style="background-image: url('Payments.png');"></div>
+                            <h3>Payments</h3>
+                            <p>Online payment services for citizens </p>
+                        </a>
+                    </article>
+                    <article class="grid-item">
+                        <a href="Education.html">
+                            <div class="image-container" style="background-image: url('education.jpg');"></div>
+                            <h3>Education</h3>
+                            <p>Information on educational services.</p>
+                        </a>
+                    </article>
+                    <article class="grid-item">
+                        <a href="Application.html">
+                            <div class="image-container" style="background-image: url('application.png');"></div>
+                            <h3>Application</h3>
+                            <p>Submit applications for various services.</p>
+                        </a>
+                    </article>
+                    <article class="grid-item">
+                        <a href="Ticket.html">
+                            <div class="image-container" style="background-image: url('ticket.png');"></div>
+                            <h3>Ticketing</h3>
+                            <p>Book tickets for various services.</p>
+                        </a>
+                    </article>
+                    <article class="grid-item">
+                        <a href="Insurance.html">
+                            <div class="image-container" style="background-image: url('insurance.png');"></div>
+                            <h3>Insurance</h3>
+                            <p>Access to insurance services.</p>
+                        </a>
+                    </article>
+                    <article class="grid-item">
+                        <a href="Banking.html">
+                            <div class="image-container" style="background-image: url('banking.png');"></div>
+                            <h3>Banking</h3>
+                            <p>Banking services and information.</p>
+                        </a>
+                    </article>
+                    <article class="grid-item">
+                        <a href="Agriculture.html">
+                            <div class="image-container" style="background-image: url('agriculture.jpg');"></div>
+                            <h3>Agriculture</h3>
+                            <p>Services related to agriculture.</p>
+                        </a>
+                    </article>
+                    <article class="grid-item">
+                        <a href="Research and Extensions.html">
+                            <div class="image-container" style="background-image: url('research.png');"></div>
+                            <h3>Research & Extensions</h3>
+                            <p>Research services and extensions.</p>
+                        </a>
+                    </article>
+                </section>
+            </section>
+        </section>
+    </div>
+</main>
+
+<footer>
+    <p style="text-align: center; padding: 20px;">&copy; 2024 Bangladesh Portal System | Designed by Shumaiha Rahman</p>
+</footer>
+
+</body>
+</html>

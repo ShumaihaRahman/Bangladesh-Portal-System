@@ -1,0 +1,125 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bangladesh National Portal - Admin Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+    <header class="bg-teal-600 text-white fixed w-full z-10">
+        <div class="container mx-auto flex justify-between items-center py-4 px-6">
+            <div>Master Admin</div>
+            <nav class="flex space-x-4">
+                <a href="http://localhost/php/signin_dept.php" class="hover:text-gray-200">Sign In</a>
+                <a href="http://localhost/php/login_dept.php" class="hover:text-gray-200">Log In</a>
+                <a href="http://localhost/php/update_dept.php" class="hover:text-gray-200">Update</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="flex flex-grow mt-16">
+        <aside class="bg-gradient-to-l from-teal-800 to-teal-400 text-white w-64 p-6">
+            <nav class="space-y-2">
+                <a href="homepage_admin.html" class="block hover:text-gray-200">Dashboard</a>
+                <a href="homepage.html" class="block hover:text-gray-200">Homepage</a>
+                <a href="setting.html" class="block hover:text-gray-200">Settings</a>
+                <a href="page_manegement.html" class="block hover:text-gray-200">Page Management</a>
+                <a href="Team_management.html" class="block hover:text-gray-200">Team Management</a>
+                <a href="Service_management.html" class="block hover:text-gray-200">Services Management</a>
+                <a href="enquiry_management.html" class="block hover:text-gray-200">Enquiry Management</a>
+                <a href="licence.html" class="block bg-teal-600 p-2 rounded">Licence</a>
+                <a href="storage.html" class="block hover:text-gray-200">Storage</a>
+            </nav>
+        </aside>
+
+
+        <main class="flex-grow p-6">
+            <div class="bg-white p-6 rounded shadow-lg">
+                <h2 class="text-xl font-bold mb-4">Enquiry Management</h2>
+                <div class="grid grid-cols-2 gap-6 mb-6">
+                    <div class="bg-red-100 p-4 rounded shadow-md">
+                        <h3 class="text-lg font-semibold mb-2">Total Enquiries</h3>
+                        <p class="text-gray-700">1500</p>
+                    </div>
+                    <div class="bg-blue-100 p-4 rounded shadow-md">
+                        <h3 class="text-lg font-semibold mb-2">Pending Enquiries</h3>
+                        <p class="text-gray-700">300</p>
+                    </div>
+                    <div class="bg-green-100 p-4 rounded shadow-md">
+                        <h3 class="text-lg font-semibold mb-2">Resolved Enquiries</h3>
+                        <p class="text-gray-700">1200</p>
+                    </div>
+                    <div class="bg-yellow-100 p-4 rounded shadow-md">
+                        <h3 class="text-lg font-semibold mb-2">Enquiry Resolution Rate</h3>
+                        <div class="relative pt-1">
+                            <div class="overflow-hidden h-2 mb-4 text-xs flex rounded bg-teal-200">
+                                <div style="width: 80%" class="shadow-none flex flex-col text-center whitespace-nowrap text-white justify-center bg-teal-500"></div>
+                            </div>
+                            <p class="text-gray-700">80% Resolved</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="text-lg font-bold mb-4">Recent Enquiries</h3>
+                <div class="bg-gray-100 p-4 rounded shadow-md">
+                    <table class="min-w-full bg-white">
+                        <thead>
+                            <tr>
+                                <th class="py-2 px-4 border-b">Enquiry ID</th>
+                                <th class="py-2 px-4 border-b">User</th>
+                                <th class="py-2 px-4 border-b">Subject</th>
+                                <th class="py-2 px-4 border-b">Status</th>
+                                <th class="py-2 px-4 border-b">Date</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="py-2 px-4 border-b">E001</td>
+                                <td class="py-2 px-4 border-b">Asif Ahmed</td>
+                                <td class="py-2 px-4 border-b">Login Issue</td>
+                                <td class="py-2 px-4 border-b text-yellow-600">Pending</td>
+                                <td class="py-2 px-4 border-b">2023-10-01</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b">E002</td>
+                                <td class="py-2 px-4 border-b">Fahim Khan</td>
+                                <td class="py-2 px-4 border-b">Payment Failure</td>
+                                <td class="py-2 px-4 border-b text-green-600">Resolved</td>
+                                <td class="py-2 px-4 border-b">2023-09-28</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b">E003</td>
+                                <td class="py-2 px-4 border-b">Nafisa Maliyat</td>
+                                <td class="py-2 px-4 border-b">Account Locked</td>
+                                <td class="py-2 px-4 border-b text-yellow-600">Pending</td>
+                                <td class="py-2 px-4 border-b">2023-09-25</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b">E004</td>
+                                <td class="py-2 px-4 border-b">Shumaiha Rahman</td>
+                                <td class="py-2 px-4 border-b">Service Request</td>
+                                <td class="py-2 px-4 border-b text-green-600">Resolved</td>
+                                <td class="py-2 px-4 border-b">2023-09-20</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b">E005</td>
+                                <td class="py-2 px-4 border-b">Othim Iqbal</td>
+                                <td class="py-2 px-4 border-b">Technical Issue</td>
+                                <td class="py-2 px-4 border-b text-yellow-600">Pending</td>
+                                <td class="py-2 px-4 border-b">2023-09-18</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

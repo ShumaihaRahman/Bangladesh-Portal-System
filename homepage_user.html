@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        header {
+
+            background: linear-gradient(to right, #69c26c, #3fa744);
+            /* Gradient from green to dark green */
+
+            color: rgb(233, 52, 52);
+            /* White text */
+
+            padding: 20px;
+            /* Padding around the text */
+
+            text-align: left;
+            /* Center the text */
+
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #dff5bb;
+        }
+
+        .main-content {
+            padding: 20px;
+        }
+
+        .hero-article-section {
+            margin-bottom: 40px;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .hero-content h1 {
+            color: rgb(151, 11, 11);
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            /* 4 columns */
+            gap: 10px;
+            /* Space between boxes */
+            padding: 20px;
+        }
+
+        .grid-item {
+            background-color: #f9f9f9;
+            /* Light background */
+            border-radius: 8px;
+            /* Rounded corners */
+            overflow: hidden;
+            /* To prevent overflow of images */
+            transition: transform 0.3s ease;
+            /* Smooth transition for hover */
+            text-align: center;
+            /* Center the text */
+            height: 150px;
+            /* Fixed height for the box */
+            position: relative;
+            /* Positioning for the image */
+        }
+
+        .grid-item .image-container {
+            height: 70%;
+            /* Height for the image container */
+            background-size: cover;
+            /* Cover the entire area */
+            background-position: center;
+            /* Center the image */
+        }
+
+        .grid-item h3 {
+            padding: 5px;
+            /* Space around the text */
+            margin: 0;
+            /* Remove default margin */
+            background-color: #ffffff;
+            /* White background for the name compartment */
+            border-top: 1px solid #ddd;
+            /* Optional border */
+        }
+
+        .grid-item:hover {
+            transform: scale(1.05);
+            
+        }
+
+        nav {
+
+            background-color: #c3f09c;
+            color: white;
+            padding: 10px;
+        }
+
+        nav ul li ul {
+            display: none;
+            position: relative;
+            background-color: #bff0b0;
+            min-width: 10px;
+            z-index: 1;
+            padding: 10px;
+            column-count: 2;
+            column-gap: 2px;
+        }
+
+        nav ul li:hover ul {
+            display: block;
+        }
+
+        nav ul li ul li {
+            float: none;
+            color: rgb(255, 255, 255);
+            padding: 5px 0;
+        }
+
+        nav ul li ul li a {
+            color: rgb(9, 9, 10);
+            text-decoration: none;
+        }
+
+        nav ul li ul li a:hover {
+            text-decoration: underline;
+        }
+
+        nav {
+            margin-top: 70px;
+        }
+        .features-section {
+    display: flex;
+    margin-top: 20px;
+    background-color: #f2f8cd;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.features-image {
+    flex: 2; 
+    padding: 10px;
+}
+
+.features-box {
+    flex: 2; 
+    padding: 10px;
+}
+
+.features-section h2 {
+    color: #a11e1c;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+.features-box h3 {
+    color: #5cb85c;
+    margin-top: 15px;
+}
+
+.features-box ul {
+    list-style-type: disc;
+    margin-right: 20px;
+}
+        
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <h1>Bangladesh Portal System</h1>
+        <h2>Welcome!</h2>
+    </header>
+
+    <!-- Navigation Section -->
+    <nav>
+        <ul class="sidebar">
+            <li onclick="hideSidebar()"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="28px"
+                        viewBox="0 -960 960 960" width="28px" fill="#5f6368">
+                        <path
+                            d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z" />
+                    </svg></a></li>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="about.html">About Bangladesh</a></li>
+            <li><a href="Services.html">E.Services</a>
+                <ul>
+                    <li><a href="NID.html">NID</a></li>
+                    <li><a href="Finance and Taxation.html">Finance & Taxation</a></li>
+                    <li><a href="Ticket.html">Ticketing</a></li>
+                    <li><a href="Application.html">Application</a></li>
+                    <li><a href="Payments.html">Payments</a></li>
+                    <li><a href="Health.html">Health</a></li>
+                    <li><a href="Government JOB.html">Government Jobs</a></li>
+                    <li><a href="Education.html">Education</a></li>
+                    <li><a href="Insurance.html">Insurance</a></li>
+                    <li><a href="Banking.html">Banking</a></li>
+                    <li><a href="Home.html">Department</a></li>
+                    <li><a href="Research and Extensions.html">Research & Extensions</a></li>
+                </ul>
+            </li>
+            <li><a href="#">User</a>
+                <ul>
+                    <li><a href="http://localhost/php/signin_user.php">Sign In</a></li>
+                    <li><a href="http://localhost/php/login_user.php">Log In</a></li>
+                    <li><a href="http://localhost/php/delete_user.php">Delete</a></li>
+                    <li><a href="http://localhost/php/update_user.php">Update</a></li>
+                </ul>
+            </li>
+            <li><a href="http://bdlaws.minlaw.gov.bd/laws-of-bangladesh-chronological-index.html">Law & Rules</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <ul>
+            <li class="hideOnMobile"><a href="homepage.html">Homepage</a></li>
+            <li class="hideOnMobile"><a href="about.html">About Bangladesh</a></li>
+            <li class="hideOnMobile"><a href="http://localhost/php/view_finance.php">E.Services</a>
+                <ul>
+                    <li><a href="NID.html">NID</a></li>
+                    <li><a href="Finance and Taxation.html">Finance & Taxation</a></li>
+                    <li><a href="Ticket.html">Ticketing</a></li>
+                    <li><a href="Application.html">Application</a></li>
+                    <li><a href="Payments.html">Payments</a></li>
+                    <li><a href="Health.html">Health</a></li>
+                    <li><a href="Government JOB.html">Government Jobs</a></li>
+                    <li><a href="Education.html">Education</a></li>
+                    <li><a href="Insurance.html">Insurance</a></li>
+                    <li><a href="Banking.html">Banking</a></li>
+                    <li><a href="Home.html">Departmnent</a></li>
+                    <li><a href="Research and Extensions.html">Research & Extensions</a></li>
+                </ul>
+            </li>
+            <li class="hideOnMobile"><a href="#">User </a>
+                <ul>
+                    <li><a href="http://localhost/php/signin_user.php">Sign In</a></li>
+                    <li><a href="http://localhost/php/login_user.php">Log In</a></li>
+                    <li><a href="http://localhost/php/delete_user.php">Delete</a></li>
+                    <li><a href="http://localhost/php/update_user.php">Update</a></li>
+                </ul>
+            </li>
+            <li class="hideOnMobile"><a
+                    href="http://bdlaws.minlaw.gov.bd/laws-of-bangladesh-chronological-index.html">Law & Rules</a></li>
+            <li class="hideOnMobile"><a href="contact.html">Contact</a></li>
+            <li class="menu-button" onclick="showSidebar()"><a href="#"><svg xmlns="http://www.w3.org/2000/svg"
+                        height="26px" viewBox="0 -960 960 960" width="26px" fill="#5f6368">
+                        <path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z" />
+                    </svg></a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Section -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Hero Section and Article Section -->
+            <section class="hero-article-section">
+                <section class="hero">
+                    <div class="hero-content">
+                        <h1 style="color:rgb(225, 31, 31);">NEWS TODAY</h1>
+                        <p>Discover my latest news and press releases.</p>
+                        <br>
+                        <a href="https://thebangladeshtoday.com/" class="btn">Learn More..</a>
+                        <br> 
+                        <img src="NEWS2.jpg" alt="News Image" style="width: 100%; height: auto; margin-top: 10px;">
+                    </div>
+                    
+                </section>
+
+                <section class="article-section">
+                    <section class="grid-container">
+                        <!-- Create 12 boxes -->
+                        <article class="grid-item">
+                            <a href="NID.html">
+                                <div class="image-container" style="background-image: url('NID.jpg');"></div>
+                                <h3>NID</h3>
+                            </a>
+                        </article>
+                        <article class="grid-item">
+                            <a href="Health.html">
+                                <div class="image-container" style="background-image: url('Health.png');"></div>
+                                <h3>Health</h3>
+                            </a>
+                        </article>
+                        <article class="grid-item">
+                            <a href="Finance and Taxation.html">
+                                <div class="image-container" style="background-image: url('Finance.png');"></div>
+                                <h3>Finance & Taxation</h3>
+                            </a>
+                        </article>
+                        <article class="grid-item">
+                            <a href="JOB.html">
+                                <div class="image-container" style="background-image: url('jobs.png');"></div>
+                                <h3>Government Jobs</h3>
+                            </a>
+                        </article>
+                        <article class="grid-item">
+                            <a href="Payments .html">
+                                <div class="image-container" style="background-image: url('Payments.png');"></div>
+                                <h3>Payments</h3>
+                            </a>
+                        </article>
+                        <article class="grid-item">
+                            <a href="Education.html">
+                                <div class="image-container" style="background-image: url('education.jpg');"></div>
+                                <h3>Education</h3>
+                            </a>
+                        </article>
+                        <article class="grid-item">
+                            <a href="Application.html">
+                                <div class="image-container" style="background-image: url('application.png');"></div>
+                                <h3>Application</h3>
+                            </a>
+                        </article>
+                        <article class="grid-item">
+                            <a href="Ticket.html">
+                                <div class="image-container" style="background-image: url('ticket.png');"></div>
+                                <h3>Ticketing</h3>
+                            </a>
+                        </article>
+                        <article class="grid-item">
+                            <a href="Insurance.html">
+                                <div class="image-container" style="background-image: url('insurance.png');"></div>
+                                <h3>Insurance</h3>
+                            </a>
+                        </article>
+                        <article class="grid-item">
+                            <a href="Banking.html">
+                                <div class="image-container" style="background-image: url('banking.png');"></div>
+                                <h3>Banking</h3>
+                            </a>
+                        </article>
+                        <article class="grid-item">
+                            <a href="Home.html">
+                                <div class="image-container" style="background-image: url('Screenshot\ 2024-11-18\ at\ 12-24-37\ department\ picture\ -\ Google\ Search.png');"></div>
+                                <h3>Departments</h3>
+                            </a>
+                        </article>
+                        <article class="grid-item">
+                            <a href="Research and Extensions.html">
+                                <div class="image-container" style="background-image: url('research.png');"></div>
+                                <h3>Research & Extensions</h3>
+                            </a>
+                        </article>
+                    </section>
+
+                </section>
+            </section>
+
+            <section class="features-section">
+
+                <div class="features-image">
+                    <img src="collage.jpg" alt="Features Image" style="width: 100%; height: auto;">
+                    <img src="collage2.jpg" alt="Features Image" style="width: 100%; height: auto;">
+                </div>
+            
+                <div class="features-box">
+            
+                    <h2>Explore a World of Online Services</h2>
+            
+                    <h3>User Account Management:</h3>
+                    <ul>
+                        <li>Create personal accounts</li>
+                        <li>Update personal information</li>
+                        <li>Reset passwords</li>
+                        <li>Delete accounts</li>
+                    </ul>
+            
+                    <h3>Tax Services:</h3>
+                    <ul>
+                        <li>Calculate taxes</li>
+                        <li>View past tax return status</li>
+                        <li>Check past tax payment status</li>
+                    </ul>
+            
+                    <h3>Payment Services:</h3>
+                    <ul>
+                        <li>Access all payment links in one place</li>
+                    </ul>
+            
+                    <h3>Ticket Services:</h3>
+                    <ul>
+                        <li>Book tickets</li>
+                        <li>Update ticket dates</li>
+                        <li>Track ticket status</li>
+                    </ul>
+            
+                    <h3>Department and Service Information:</h3>
+                    <ul>
+                        <li>View information about different departments and their services</li>
+                    </ul>
+            
+                    <h3>Citizen Services:</h3>
+                    <ul>
+                        <li>Apply for jobs</li>
+                        <li>Register for a National ID card</li>
+                        <li>Manage NID accounts</li>
+                        <li>Access FAQs</li>
+                        <li>Use e-services</li>
+                        <li>Access law and order information</li>
+                    </ul>
+            
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer
+        style="background-color: #103310; color: white; padding: 30px; text-align: center; font-family: Arial, sans-serif;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <p style="margin: 10px 0; font-size: 16px;">&copy; 2024 Bangladesh National Portal. All rights reserved.</p>
+            <p style="margin: 10px 0; font-size: 14px;">For inquiries, contact us at:
+                <a href="mailto:info@bangladeshportal.gov.bd"
+                    style="color: #ecf0f1; text-decoration: none;">info@bangladeshportal.gov.bd</a>
+            </p>
+            <div style="margin: 20px 0;">
+                <a href="https://www.facebook.com/bangladeshportal" target="_blank" style="margin: 0 15px;">
+                    <img src="facebook-icon.png" alt="Facebook"
+                        style="width: 30px; height: 30 px; transition: transform 0.3s;">
+                </a>
+                <a href="https://twitter.com/bangladeshportal" target="_blank" style="margin: 0 15px;">
+                    <img src="twitter-logo-2429.png" alt="Twitter"
+                        style="width: 30px; height: 30px; transition: transform 0.3s;">
+                </a>
+                <a href="https://www.instagram.com/bangladeshportal" target="_blank" style="margin: 0 15px;">
+                    <img src="instagram-icon.png" alt="Instagram"
+                        style="width: 30px; height: 30px; transition: transform 0.3s;">
+                </a>
+            </div>
+            <div style="margin-top: 20px;">
+                <a href="privacy-policy.html"
+                    style="color: #ecf0f1; margin: 0 15px; text-decoration: none; font-size: 14px;">Privacy Policy</a>
+                <a href="terms-of-service.html"
+                    style="color: #ecf0f1; margin: 0 15px; text-decoration: none; font-size: 14px;">Terms of Service</a>
+                <a href="contact.html"
+                    style="color: #ecf0f1; margin: 0 15px; text-decoration: none; font-size: 14px;">Contact Us</a>
+            </div>
+        </div>
+        <p style="text-align: center; padding: 10px;">&copy; 2024 Bangladesh Portal System | Designed by Shumaiha Rahman</p>
+    </footer>
+
+    <script>
+        function showSidebar() {
+            const sidebar = document.querySelector('.sidebar');
+            sidebar.style.display = sidebar.style.display === 'flex' ? 'none' : 'flex';
+        }
+
+        const sidebar = document.querySelector('.sidebar');
+        sidebar.style.display = 'none';
+
+        function hideSidebar() {
+            const sidebar = document.querySelector('.sidebar');
+            sidebar.style.display = 'none';
+        }
+
+        const icons = document.querySelectorAll('footer a img');
+        icons.forEach(icon => {
+            icon.addEventListener('mouseover', () => {
+                icon.style.transform = 'scale(1.1)';
+            });
+            icon.addEventListener('mouseout', () => {
+                icon.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+
+</body>
+
+</html>

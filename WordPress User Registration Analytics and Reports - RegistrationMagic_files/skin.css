@@ -1,0 +1,107 @@
+
+/* ------- The links --------- */
+a, a:active, a:visited { color: #0083e8; }
+a:hover { color: #888; }
+.sec-nav a, .sec-nav li > a { color: #d3d3d1; }
+.sidebar li > a:hover, .sidebar li:hover > a { color: #0083e8; }
+
+blockquote .author, blockquote em, blockquote i, blockquote cite { color: #0083e8; }
+.page-links a, .page-links a:visited, .pagination a, .pagination a:visited { background-color: #0083e8; }
+
+.dropdown-menu-wrap ul.sub-menu li:hover > a { color: #0083e8;}
+.dropdown-menu-wrap > ul.menu > li.active { border-color: #0083e8; }
+.dropdown-menu-wrap > ul.menu > li:hover { border-color: #0083e8; }
+.dropdown-menu-wrap > ul.menu > li.sfHover { border-color: transparent ; }
+#primary-menu > ul.menu > li > a:hover { color: #0083e8; }
+
+#title-area { background-color: #0083e8; }
+#custom-title-area { background-color: #0083e8; }
+.post-list .entry-title a:hover, .post-snippets .hentry .entry-title a:hover { color: #0083e8; }
+#content .hentry .entry-meta a:hover { color: #0083e8; }
+.sticky .entry-snippet { border-color: #0083e8;}
+.post-snippets .byline a:hover { color: #0083e8;}
+.byline span i { color: #0083e8;}
+a.more-link:hover { color: #0083e8; }
+a.comment-reply-link, a.comment-edit-link { background-color: #0083e8; }
+a.comment-reply-link:visited, a.comment-edit-link:visited { background-color: #0083e8; }
+
+.top-of-page a:hover, .post-list .byline a, .post-list .byline a:active, .post-list .byline a:visited,
+#content .hentry h2.entry-title a:hover, .entry-meta span i, .read-more a, .loop-nav a:hover { color: #0083e8; }
+button, .button, input[type=button], input[type="submit"], input[type="reset"] { background-color: #0083e8; border-color: #0083e8;}
+.button.theme:hover { background: #0083e8 !important; border-color: #0083e8 !important; }
+.button.theme { border-color: #0083e8; }
+
+#flickr-widget .flickr_badge_image img:hover { border-color: #0083e8; }
+ul#recentcomments li.recentcomments a { color: #0083e8; }
+.tagcloud a:hover { background-color: #0083e8; }
+input#mc_signup_submit { background-color: #0083e8 !important; }
+
+.header-fancy span { background-color: #0083e8; }
+h3.fancy-header { background-color: #0083e8;}
+
+.heading .title.dashed:after { background-color: #0083e8; }
+
+.segment.slogan blockquote .footer cite { color: #0083e8; }
+.portfolio-label { color: #0083e8; }
+#showcase-filter a:hover, #showcase-filter a.active, #showcase-links a:hover, #showcase-links a.active { background: #0083e8; border-color: #0083e8; }
+
+.stats-bar-content { background: #0083e8; }
+.animate-numbers .stats .number { color: #0083e8;}
+
+.pricing-table .pricing-plan.highlight .top-header h3 { color: #0083e8 !important; }
+
+.testimonials2-slider-container blockquote cite i { color: #0083e8; }
+.client-testimonials2 .header cite { color: #0083e8;}
+.testimonials-slider-container cite .client-name { color: #0083e8; }
+.app-benefit i { color: #0083e8;}
+.member-profile h3:after { background-color: #0083e8; }
+#showcase-filter a:hover { background: #0083e8; border-color: #0083e8; }
+.featured-items h4:after { background-color: #0083e8; }
+
+#column-shortcode-section p { background: #0083e8; }
+
+
+#sidebars-footer .widget_text a.small, #sidebars-footer .widget_text a.small:visited,
+#home-intro h2 span { color: #0083e8; }
+#sidebar-header .social-list a:hover i { color: #0083e8; }
+
+.image-info-buttons i, .image-info h3 a:hover, .image-info .terms a:hover { color: #0083e8; }
+input:focus, textarea:focus, #content .contact-form input:focus, #content .contact-form textarea:focus,
+.sec-nav .contact-form input:focus, .sec-nav .contact-form textarea:focus { border-color: rgba(0, 131 , 232, 0.8); }
+#home2-heading .heading2 h2, #home3-heading .heading2 h2 { background: rgba(0, 131 , 232, 0.7); }
+
+.sec-nav .button:hover, .sec-nav button:hover, .sec-nav input[type="button"]:hover, .sec-nav input[type="submit"]:hover, .sec-nav input[type="reset"]:hover {
+background-color: #0083e8 !important;
+border-color: #0083e8 !important;
+}
+.sec-nav a:hover, .sec-nav li > a:hover { color: #0083e8; }
+
+.tabs .current, .tabs .current:hover, .tabs li.current a { border-top-color: #0083e8; }
+
+ul.tab-list { border-bottom: 1px solid #0083e8; }
+ul.tab-list li a.visible, ul.tab-list li a.flex-active { border-bottom: 3px solid #0083e8; }
+ul.tab-list li a:hover { color: #0083e8; }
+#features-slider ul.tab-list li a.visible i, #features-slider ul.tab-list li a.visible span,
+#features-slider ul.tab-list li a.flex-active i, #features-slider ul.tab-list li a.flex-active span,
+#features-slider2 ul.tab-list li a.flex-active i, #features-slider2 ul.tab-list li a.flex-active span { color: #0083e8; }
+
+#services-slider ul.tab-list li a.visible i, #services-slider ul.tab-list li a.visible span,
+#services-slider ul.tab-list li a.flex-active i, #services-slider ul.tab-list li a.flex-active span { color: #0083e8; }
+
+.team-member:hover h3 a { color: #0083e8; }
+
+#app-intro .heading .title { color: #0083e8; }
+.app-benefit i, .agency-benefit i { color: #0083e8; }
+#styleswitcher-button i { color: #0083e8; }
+
+/* Plugins Skins Styles */
+
+/* --------- Other Plugins ---------- */
+
+.tp_recent_tweets li a { color: #0083e8 !important; }
+
+.tp-caption.medium_bg_fusion { background-color: #0083e8 !important; }
+
+.widget .instagram-pics img:hover { border-color: #0083e8; }
+
+

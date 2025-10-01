@@ -1,0 +1,62 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bangladesh National Portal - Admin Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+    <header class="bg-teal-600 text-white fixed w-full z-10">
+        <div class="container mx-auto flex justify-between items-center py-4 px-6">
+            <div>Master Admin</div>
+            <nav class="flex space-x-4">
+                <a href="http://localhost/php/signin_dept.php" class="hover:text-gray-200">Sign In</a>
+                <a href="http://localhost/php/login_dept.php" class="hover:text-gray-200">Log In</a>
+                <a href="http://localhost/php/update_dept.php" class="hover:text-gray-200">Update</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="flex flex-grow mt-16">
+        <aside class="bg-gradient-to-l from-teal-800 to-teal-400 text-white w-64 p-6">
+            <nav class="space-y-2">
+                <a href="homepage_admin.html" class="block hover:text-gray-200">Dashboard</a>
+                <a href="homepage.html" class="block hover:text-gray-200">Homepage</a>
+                <a href="setting.html" class="block hover:text-gray-200">Settings</a>
+                <a href="page_manegement.html" class="block hover:text-gray-200">Page Management</a>
+                <a href="Team_management.html" class="block hover:text-gray-200">Team Management</a>
+                <a href="Service_management.html" class="block hover:text-gray-200">Services Management</a>
+                <a href="enquiry_management.html" class="block hover:text-gray-200">Enquiry Management</a>
+                <a href="licence.html" class="block bg-teal-600 p-2 rounded">Licence</a>
+                <a href="storage.html" class="block hover:text-gray-200">Storage</a>
+            </nav>
+        </aside>
+
+
+        <main class="flex-grow p-6">
+            <div class="mt-8">
+                <h2 class="text-2xl font-bold mb-4">Website Licence Information</h2>
+                <div class="bg-white p-6 rounded shadow-lg">
+                    <h3 class="text-xl font-bold mb-4">Licence Details</h3>
+                    <p class="mb-4">This website is licensed under the following terms and conditions. Please read them carefully to understand your rights and responsibilities when using this website.</p>
+                    <ul class="list-disc list-inside">
+                        <li><strong>Licence Type:</strong> Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</li>
+                        <li><strong>Attribution:</strong> You must give appropriate credit, provide a link to the licence, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li>
+                        <li><strong>NonCommercial:</strong> You may not use the material for commercial purposes.</li>
+                        <li><strong>ShareAlike:</strong> If you remix, transform, or build upon the material, you must distribute your contributions under the same licence as the original.</li>
+                        <li><strong>No additional restrictions:</strong> You may not apply legal terms or technological measures that legally restrict others from doing anything the licence permits.</li>
+                    </ul>
+                    <p class="mt-4">For more information, please visit the <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" class="text-teal-600 hover:underline" target="_blank">Creative Commons Licence page</a>.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

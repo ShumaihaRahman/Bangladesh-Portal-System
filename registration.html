@@ -1,0 +1,187 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NID Registration Form</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <style>
+        body { 
+            font-family: 'Arial', sans-serif; 
+            background-color: #e0f7e0; /* Basil background */
+        }
+        .container { 
+            max-width: 600px; 
+            margin: 50px auto; 
+            padding: 20px; 
+            background: #f0fff0; /* Very light matte basil */
+            border-radius: 8px; 
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+        }
+        h2 { 
+            text-align: center; 
+            color: #333; 
+        }
+        .form-group { 
+            margin-bottom: 15px; 
+        }
+        label { 
+            display: block; 
+            font-weight: bold; 
+            color: #555; 
+        }
+        input[type="text"], input[type="email"], input[type="date"], input[type="tel"], select { 
+            width: 100%; 
+            padding: 8px; 
+            margin-top: 5px; 
+            border: 1px solid #ccc; 
+            border-radius: 4px; 
+        }
+        button { 
+            width: 100%; 
+            padding: 10px; 
+            background-color: #10B981; /* Emerald */
+            color: white; 
+            border: none; 
+            border-radius: 4px; 
+            font-size: 16px; 
+            cursor: pointer; 
+        }
+        button:hover { 
+            background-color: #059669; /* Darker emerald */
+        }
+        header {
+            background-color: #c8e6c9; /* Basil background for header */
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav {
+            margin: 10px 0;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .hidden {
+            display: none;
+        }
+
+        #successMessage {
+
+font-size: 20px; /* Increased font size */
+
+font-weight: bold; /* Make it bold */
+
+color:greenyellow; /* Keep the color green */
+
+text-align: center; /* Center the text */
+
+margin-top: 10px; /* Add some top margin */
+
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Bangladesh National Portal</h1>
+    <nav>
+        <a href="homepage_user.html">Home</a>
+        <a href="nid.html">NID</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>NID Registration Form</h2>
+    <form id="nidForm">
+        <h3>User Information</h3>
+        <div class="form-group">
+            <label for="full_name">Full Name:</label>
+            <input type="text" id="full_name" name="full_name" required>
+        </div>
+        <div class="form-group">
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+        </div>
+        <div class="form-group">
+            <label for="birth_place">Birth Place:</label>
+            <input type="text" id="birth_place" name="birth_place" required>
+        </div>
+        <div class="form-group">
+            <label for="birth_registration_number">Birth Registration Number:</label>
+            <input type="text" id="birth_registration_number" name="birth_registration_number" required>
+        </div>
+        <div class="form-group">
+            <label for="father_name">Father's Name:</label>
+            <input type="text" id="father_name" name="father_name" required>
+        </div>
+        <div class="form-group">
+            <label for="mother_name">Mother's Name:</label>
+            <input type="text" id="mother_name" name="mother_name" required>
+        </div>
+        <div class="form-group">
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender" required>
+                <option value="female">Female</option>
+                <option value="male">Male</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="nationality">Nationality:</label>
+            <input type="text" id="nationality" name="nationality" required>
+        </div>
+        <div class="form-group">
+            <label for="address">Address:</label>
+            <input type="text" id="address" name="address" required>
+        </div>
+        <div class="form-group">
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+            <label for="photo">Photo:</label>
+            <input type="file" id="photo" name="photo" accept="image/*" required>
+        </div>
+        <button type="submit" style="background-color: #91dc93; ">Submit</button>
+    </form>
+    
+    <div id="resultBox" class="hidden">
+        <h3>Submitted Data:</h3>
+        <div id="submittedData"></div>
+        <p id="successMessage" style="color: green;"></p>
+        
+    </div>
+</div>
+
+<script>
+    document.getElementById('nidForm').addEventListener('submit', (event) => {
+        event.preventDefault();
+
+        const formData = new FormData(event.target);
+        let submittedInfo = '';
+        formData.forEach((value, key) => {
+            const formattedKey = key.replace(/_/g, ' ').replace(/\b\w/g, char => char.toUpperCase());
+            submittedInfo += `<strong>${formattedKey}:</strong> ${value}<br>`;
+        });
+
+        document.getElementById('submittedData').innerHTML = submittedInfo;
+
+        document.getElementById('successMessage').innerText = 'Successful NID Registration! Keep an eye on your email for further information.';
+
+        document.getElementById('resultBox').classList.remove('hidden');
+        event.target.reset();
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+/**
+ *
+ * Custom.css file helps you override css style elements defined in style.css and the skins too. Very handy for customization without touching the
+ * theme code.
+ * You may want to backup and retain this file when updating the theme to retain customizations.
+ *
+ */
+
+ /*--- Fonts---*/
+
+ @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+p.comments-closed {
+    display: none;
+    }
+
+
+/* ----- Custom Styles ----*/
+.heading2 .title, h1, h2, h3 {
+    font-weight: 300;
+    }
+
+.video-section .video-header .header-content .text,
+.ytp-video-section .video-header .header-content .text {
+    font-weight: 300;
+    }
+.segment.slogan blockquote {
+    font-weight: 300;
+    }
+h4, h5, h6, .pricing-table .top-header h3 {
+    font-weight: 400;
+    }
+.heading2 .title strong, h3.fancy-header, .post-snippets .hentry .entry-title {
+    font-weight: 400;
+    }
+
+#side-menu ul.menu li a {
+    font-weight: 300;
+    }
+
+
+    /*--- New CSS---*/
+
+    .rm-pricing-header-wrap {
+        background-color: #F9FAFB;
+        text-align: center;
+    }
+    .rm-pricing-header-wrap h1{font-family: "EB Garamond";}
+
+
+    .rm-pricing-header-wrap .rm-pricing-note{
+        font-family: "Inter", sans-serif;
+        text-decoration: underline;
+    }
+
+    .rm-premium-block {
+        border-width: 0px 1px 0px 1px !important;
+    }
+
+    .rm-pricingFeaturesTable{
+        font-family: Inter;
+    }
+
+    .decoration .decoration-inside{
+        max-width: 100%;
+    }
+
+
+    .rm-pricingFeaturesTable tbody tr th.rm-gridTable-rowHead span{
+        border-bottom: 1px dashed #555D66;
+        font-size: 14px;
+        font-weight: 400;
+        cursor: help;
+    }
+
+    .rm-pricingFeaturesTable tbody tr th.rm-gridTable-rowHead span.rm-pricing-title.rm-pricing-title-sp{
+        cursor: auto;
+    }

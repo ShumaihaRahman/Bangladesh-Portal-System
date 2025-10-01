@@ -1,0 +1,121 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bangladesh National Portal - Admin Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+    <header class="bg-teal-600 text-white fixed w-full z-10">
+        <div class="container mx-auto flex justify-between items-center py-4 px-6">
+            <div>Master Admin</div>
+            <nav class="flex space-x-4">
+                <a href="http://localhost/php/signin_dept.php" class="hover:text-gray-200">Sign In</a>
+                <a href="http://localhost/php/login_dept.php" class="hover:text-gray-200">Log In</a>
+                <a href="http://localhost/php/update_dept.php" class="hover:text-gray-200">Update</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="flex flex-grow mt-16">
+        <aside class="bg-gradient-to-l from-teal-800 to-teal-400 text-white w-64 p-6">
+            <nav class="space-y-2">
+                <a href="homepage_admin.html" class="block hover:text-gray-200">Dashboard</a>
+                <a href="homepage.html" class="block hover:text-gray-200">Homepage</a>
+                <a href="setting.html" class="block hover:text-gray-200">Settings</a>
+                <a href="#page-management" class="block hover:text-gray-200">Page Management</a>
+                <a href="#team-management" class="block hover:text-gray-200">Team Management</a>
+                <a href="#services-management" class="block hover:text-gray-200">Services Management</a>
+                <a href="enquiry_management.html" class="block hover:text-gray-200">Enquiry Management</a>
+                <a href="#licence" class="block hover:text-gray-200">Licence</a>
+                <a href="#storage" class="block hover:text-gray-200">Storage</a>
+            </nav>
+        </aside>
+
+        <main class="flex-grow p-6">
+            <div class="grid grid-cols-5 gap-6">
+                <div class="bg-red-400 border border-gray-300 p-4 text-center rounded hover:bg-red-500 text-white shadow-md h-32">
+                    <a href="user_admin.html" class="flex flex-col items-center">
+                        <img alt="User  icon in grey" class="mx-auto mb-2 opacity-50" height="50" src="https://storage.googleapis.com/a1aa/image/XkaEA7zeQ2y2NKL6Rg7SEe4T5ioNlGTjtPJrAc1350zQ6yzTA.jpg" width="50"/>
+                        User
+                    </a>
+                </div>
+                <div class="bg-blue-400 border border-gray-300 p-4 text-center rounded hover:bg-blue-500 text-white shadow-md h-32">
+                    <a href="nid_admin.html" class="flex flex-col items-center">
+                        <img alt="NID icon in grey" class="mx-auto mb-2 opacity-50" height="50" src="https://storage.googleapis.com/a1aa/image/gP9aWNUkyGoBP1MtpbqzhUtJFCEROsv7Vi1JZ892W2viu88E.jpg" width="50"/>
+                        NID
+                    </a>
+                </div>
+                <div class="bg-green-400 border border-gray-300 p-4 text-center rounded hover:bg-green-500 text-white shadow-md h-32">
+                    <a href="department_admin.html" class="flex flex-col items-center">
+                        <img alt="Department icon in grey" class="mx-auto mb-2 opacity-50" height="50" src="https://storage.googleapis.com/a1aa/image/RPevumeNxrt3sUfUXEAevnRADbzbwr9dQslMJzIvq7h8oLPPB.jpg" width="50"/>
+                        Department
+                    </a>
+                </div>
+                <div class="bg-yellow-400 border border-gray-300 p-4 text-center rounded hover:bg-yellow-500 text-white shadow-md h-32">
+                    <a href="service_admin.html" class="flex flex-col items-center">
+                        <img alt="Service icon in grey" class="mx-auto mb-2 opacity-50" height="50" src="https://storage.googleapis.com/a1aa/image/FDfMioeeYiJtKIa9jlMnEsRFoG6jVv8bPOoTK8gqDa2i0lnnA.jpg" width="50"/>
+                        Service
+                    </a>
+                </div>
+                <div class="bg-purple-400 border border-gray-300 p-4 text-center rounded hover:bg-purple-500 text-white shadow-md h-32">
+                    <a href="application_admin.html" class="flex flex-col items-center">
+                        <img alt="Application icon in grey" class="mx-auto mb-2 opacity-50" height="50" src="https://storage.googleapis.com/a1aa/image/ve01hq2yQBxehEnPdSYUuU87je3cibkCpXEuCUbpjNfPpLPPB.jpg" width="50"/>
+                        Application
+                    </a>
+                </div>
+                <div class="bg-pink-400 border border-gray-300 p-4 text-center rounded hover:bg-pink-500 text-white shadow-md h-32">
+                    <a href="job_admin.html" class="flex flex-col items-center">
+                        <img alt="Job icon in grey" class="mx-auto mb-2 opacity-50" height="50" src="https://storage.googleapis.com/a1aa/image/on8ydkMtgUZ6A95DfiUWJ1u8VoZbqBTltBV9ET8HnLeb6yzTA.jpg" width="50"/>
+                        Job
+                    </a>
+                </div>
+                <div class="bg-teal-400 border border-gray-300 p-4 text-center rounded hover:bg-teal-500 text-white shadow-md h-32">
+                    <a href="payment_admin.html" class="flex flex-col items-center">
+                        <img alt="Payment icon in grey" class="mx-auto mb-2 opacity-50" height="50" src="https://storage.googleapis.com/a1aa/image/UdIuIueerRlsPkf14aMF6gyQbLHVBJviTZ296us1ELIw0lnnA.jpg" width="50"/>
+                        Payment
+                    </a>
+                </div>
+                
+                <div class="bg-lime-400 border border-gray-300 p-4 text-center rounded hover:bg-lime-500 text-white shadow-md h-32">
+                    <a href="ticket_admin.html" class="flex flex-col items-center">
+                        <img alt="Ticket icon in grey" class="mx-auto mb-2 opacity-50" height="50" src="https://storage.googleapis.com/a1aa/image/zdpFcr7swy4rExEtBD1fOH6sE0zeCCnHLd6OTyJYwped0lnnA.jpg" width="50"/>
+                        Ticket
+                    </a>
+                </div>
+                <div class="bg-cyan-400 border border-gray-300 p-4 text-center rounded hover:bg-cyan-500 text-white shadow-md h-32">
+                    <a href="feedback_admin.html" class="flex flex-col items-center">
+                        <img alt="Feedback icon in grey" class="mx-auto mb-2 opacity-50" height="50" src="https://storage.googleapis.com/a1aa/image/ebEbki5Q6CQdGaztSAB6zlCoyaKT6h0Hf6OSESXaFnDS6yzTA.jpg" width="50"/>
+                        Feedback
+                    </a>
+                </div>
+                <div class="bg-purple-400 border border-gray-300 p-4 text-center rounded hover:bg-purple-500 text-white shadow-md h-32">
+                    <a href="department_admin.html" class="flex flex-col items-center">
+                        <img alt="Department Administrator icon in grey" class="mx-auto mb-2 opacity-50" height="50" src="https://storage.googleapis.com/a1aa/image/mNdYdNGkVsK8IZLuV78XkGG3frP1Becz6af0fMKCCEiUpLPPB.jpg" width="50"/>
+                        Department Administrator
+                    </a>
+                </div>
+            </div>
+       
+       <div class="mt-8 grid grid-cols-2 gap-6">
+        <div class="bg-white p-6 rounded shadow-lg">
+            <h2 class="text-xl font-bold mb-4">Statistical Overview</h2>
+            <img alt="Graph showing Statistical Overview" class="w-full h-auto" height="400" src="Screenshot (751).png" width="600"/>
+        </div>
+        <div class="bg-white p-6 rounded shadow-lg">
+            <h2 class="text-xl font-bold mb-4">Percentage Distribution of Administrative Tasks</h2>
+            <img alt="Pie Chart showing Percentage distribution of administrative tasks" class="w-full h-auto" height="300" src="Gemini_Chart_Image_x43pxgx43pxgx43p.png" width="300"/>
+        </div>
+        
+    
+        </main>
+    </div>
+</body>
+</html>

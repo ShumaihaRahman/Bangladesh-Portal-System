@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NID Correction Form</title>
+    <link rel="stylesheet" href="https://cdn.tailwindcss.com">
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f5f5f5; }
+        .container { max-width: 600px; margin: 50px auto; padding: 20px; background: #fff; border-radius: 8px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); }
+        h2 { text-align: center; color: #333; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; font-weight: bold; color: #555; }
+        input[type="text"], input[type="email"], input[type="date"], input[type="tel"], select { width: 100%; padding: 8px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; }
+        button { width: 100%; padding: 10px; background-color: #4CAF50; color: white; border: none; border-radius: 4px; font-size: 16px; cursor: pointer; }
+        button:hover { background-color: #45a049; }
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>NID Correction Form</h2>
+    <form id="nidCorrectionForm">
+        <h3>Select Information to Correct</h3>
+        <div class="form-group">
+            <label for="correctionOption">What would you like to correct?</label>
+            <select id="correctionOption" name="correctionOption" required>
+                <option value="">Select an option</option>
+                <option value="full_name">Full Name</option>
+                <option value="dob">Date of Birth</option>
+                <option value="birth_place">Birth Place</option>
+                <option value="birth_registration_number">Birth Registration Number</option>
+                <option value="father_name">Father's Name</option>
+                <option value="mother_name">Mother's Name</option>
+                <option value="gender">Gender</option>
+                <option value="nationality">Nationality</option>
+                <option value="address">Address</option>
+                <option value="phone">Phone</option>
+                <option value="email">Email</option>
+                <option value="photo">New Photo</option>
+            </select>
+        </div>
+        <div class="form-group hidden" id="specificCorrection">
+            <label for="newValue">Enter the new value:</label>
+            <input type="text" id="newValue" name="newValue" required>
+        </div>
+        <button type="submit" class="hidden" id="submitButton">Update</button>
+    </form>
+
+    <div id="resultBox" class="hidden">
+        <h3>Submitted Data:</h3>
+        <div id="submittedData"></div>
+        <p id="successMessage" style="color: green;"></p>
+        <a href="homepage.html" style="color: blue; text-decoration: underline;">Return to Homepage</a>
+        <br>
+        <a href="nid.html" style="color: blue; text-decoration: underline;">Return to NID Page</a>
+    </div>
+</div>
+
+<script>
+    const correctionOption = document.getElementById('correctionOption');
+    const specificCorrection = document.getElementById('specificCorrection');
+    const submitButton = document.getElementById('submitButton');
+
+    correctionOption.addEventListener('change', () => {
+        if (correctionOption.value) {
+            specificCorrection.classList.remove('hidden');
+            submitButton.classList.remove('hidden');
+        } else {
+            specificCorrection.classList.add('hidden');
+            submitButton.classList.add('hidden');
+        }
+    });
+
+    document.getElementById('nidCorrectionForm').addEventListener('submit', (event) => {
+        event.preventDefault();
+
+        const selectedOption = correctionOption.value;
+        const newValue = document.getElementById('newValue').value;
+
+        let submittedInfo = `<strong>${selectedOption.replace(/_/g, ' ').replace(/\b\w/g, char => char.toUpperCase())}:</strong> ${newValue}<br>`;
+
+document.getElementById('submittedData').innerHTML = submittedInfo;
+
+// Display success message
+document.getElementById('successMessage').innerText = 'Your NID information has been successfully updated!';
+
+document.getElementById('resultBox').classList.remove('hidden');
+event.target.reset();
+specificCorrection.classList.add('hidden'); // Hide the input field again
+submitButton.classList.add('hidden'); // Hide the submit button again
+});
+</script>
+
+</body>
+</html>

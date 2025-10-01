@@ -1,0 +1,324 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  min-height: 100vh;
+  background-image: url(premium_photo-1683309565422-77818a287060.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px;
+  z-index: 1;
+  background-color: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(10px);
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0);
+}
+
+
+nav {
+  background-color: rgba(255, 255, 255, 0.5);
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0);
+  padding: 10px;
+}
+
+
+nav ul {
+  width: 100%;
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+
+nav li {
+  height: 50px;
+}
+
+
+nav a {
+  height: 50px;
+  padding: 0 30px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  color: rgb(0, 0, 0);
+}
+
+
+nav a:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.05);
+
+}
+
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: 250px;
+  z-index: 999;
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  display: none;
+}
+
+
+.sidebar li {
+  width: 100%;
+}
+
+
+.sidebar a {
+  width: 100%;
+}
+
+.menu-button {
+  display: inline;
+}
+
+
+
+
+@media (max-width: 800px) {
+
+  .hideOnMobile {
+    display: none;
+  }
+
+  .menu-button {
+    display: block;
+  }
+
+}
+
+
+@media (max-width: 400px) {
+  .sidebar {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 100px;
+}
+
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+
+.hero-article-section {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+
+.hero {
+background-color: rgba(0, 0, 0, 0.1);
+padding: 20px;
+width: 50%;
+}
+
+
+
+.hero-content {
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+
+.hero-content h1 {
+  font-size: 36px;
+
+}
+
+
+.hero-content p {
+
+  font-size: 18px;
+}
+
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #d6d688;
+  color: rgb(90, 7, 7);
+  text-decoration: solid;
+  border-radius: 5px;
+}
+
+
+.btn:hover {
+  transform: scale(1.20);
+}
+
+
+.article-section {
+  width: 50%;
+  padding: 20px;
+}
+
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+
+}
+
+
+.card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+.card img {
+  width: 80px;
+  height: 50px;
+  margin: 0 5px;
+}
+
+
+.card h3 {
+  color: #000;
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+
+.card p {
+  color: #000;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+
+.card a {
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+
+.card a:hover {
+  color: #88d6bf;
+}
+
+
+.testimonial-section {
+  padding: 20px;
+}
+
+
+.testimonial-slider {
+  display: flex;
+  flex-direction: column;
+  align-items: right;
+  padding: 20px;
+}
+
+
+.testimonial {
+  padding: 20px;
+  text-align: right;
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  margin: 20px;
+
+}
+
+
+.testimonial p {
+  font-size: 18px;
+  margin: 10px 0;
+
+}
+
+
+.testimonial span {
+  font-size: 14px;
+  margin: 10px 0;
+
+}
+
+
+
+
+
+
+footer a:hover {
+  color: #88d6bf;
+
+}
+
+footer {
+  background-color: rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: center;
+  color: #000;
+  font-size: 14px;
+  margin-top: 20px;
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+  margin: 10px;
+}
+
+footer p {
+  margin: 0;
+}
+
+footer a img {
+  width: 24px;
+  height: 24px;
+  margin: 0 5px;
+}
+
+footer .copyright {
+  font-size: 12px;
+}

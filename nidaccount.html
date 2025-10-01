@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In to Your NID Account</title>
+    <link rel="stylesheet" href="https://cdn.tailwindcss.com">
+</head>
+<body class="flex items-center justify-center min-h-screen bg-gray-100">
+    <div class="container mx-auto p-4 bg-white rounded-lg shadow-md w-full max-w-md">
+        <h1 class="text-2xl font-bold text-center">Log In to Your NID Account</h1>
+        <h2 class="text-xl mt-2 text-center">Welcome back!</h2>
+        <p class="mt-2 text-center">If you don't have an account, <a href="nidsignin.html" class="text-blue-500">sign up here</a>.</p>
+
+        <form class="mt-4">
+            <div class="mb-4">
+                <label for="username_or_email" class="block text-sm font-medium text-gray-700">Username or Email:</label>
+                <input type="text" id="username_or_email" name="username_or_email" required class="mt-1 block w-full border border-gray-300 rounded-md p-2">
+            </div>
+            <div class="mb-4">
+                <label for="password" class="block text-sm font-medium text-gray-700">Password:</label>
+                <input type="password" id="password" name="password" required class="mt-1 block w-full border border-gray-300 rounded-md p-2">
+            </div>
+            <button type="submit" class="mt-4 w-full bg-blue-500 text-white font-bold py-2 rounded">Log In</button>
+        </form>
+
+        <p class="mt-4 text-center">Forgot your password? <a href="reset_password.html" class="text-blue-500">Reset it here</a>.</p>
+        <div class="text-center mt-4">
+            <a href="homepage.html" class="text-blue-500">Back to Home</a>
+            <span class="mx-2">|</span>
+            <a href="nidsignin.html" class="text-blue-500">Back to Sign In</a>
+        </div>
+    </div>
+</body>
+</html>

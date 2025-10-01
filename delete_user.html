@@ -1,0 +1,63 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Account</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+        }
+        .btn-matte {
+            background-color: #4caf50; /* Matte green */
+            color: white;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .btn-matte:hover {
+            background-color: #c82512; /* Matte red */
+            color: black;
+        }
+        .btn-matte-signup {
+            background-color: #20b2aa; /* Matte sea green */
+            color: white;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .btn-matte-signup:hover {
+            background-color: #008080; /* Darker sea green */
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex flex-col items-center min-h-screen">
+    <header class="bg-[#93e9be] text-white w-full py-4 fixed top-0 left-0 z-50">
+        <div class="container mx-auto flex justify-between items-center px-4">
+            <h1 class="text-xl font-bold">Bangladesh Portal System</h1>
+        </div>
+    </header>
+
+    <nav class="bg-[#93e9be] text-white w-full py-2 fixed top-16 left-0 z-40">
+        <div class="container mx-auto flex justify-center space-x-4">
+            <a href="homepage.html" class="hover:underline">Home</a>
+            <a href="about.html" class="hover:underline">About</a>
+            <a href="contact.html" class="hover:underline">Contact</a>
+        </div>
+    </nav>
+
+    <div class="flex flex-col md:flex-row items-center justify-center mt-32 space-y-6 md:space-y-0 md:space-x-6">
+        <div class="bg-white p-8 rounded-lg shadow-lg text-center w-80 h-64 flex flex-col justify-between">
+            <div>
+                <h1 class="text-2xl font-bold mb-4">Can't Delete Your Account</h1>
+                <p class="mb-4">You can't delete your account as you are not logged in.</p>
+            </div>
+            <button class="btn-matte py-2 px-4 rounded w-full" onclick="window.location.href='http://localhost/php/login_user.php'">Log In</button>
+        </div>
+        <div class="bg-white p-8 rounded-lg shadow-lg text-center w-80 h-64 flex flex-col justify-between">
+            <div>
+                <h1 class="text-2xl font-bold mb-4">Don't Have an Account?</h1>
+                <p class="mb-4">Sign up today to enjoy our services.</p>
+            </div>
+            <button class="btn-matte-signup py-2 px-4 rounded w-full" onclick="window.location.href='http://localhost/php/signin_user.php'">Sign Up</button>
+        </div>
+    </div>
+</body>
+</html>

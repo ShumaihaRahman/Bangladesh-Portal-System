@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bangladesh Portal System</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body class="bg-gray-100">
+
+    <!-- Navbar -->
+    <div class="navbar bg-base-100 bg-opacity-80 shadow-lg">
+        <div class="flex-1">
+            <a href="Home.html" class="btn btn-ghost text-xl font-semibold">Bangladesh Portal System</a>
+        </div>
+        <div class="flex-none">
+            <ul class="menu menu-horizontal px-1">
+                <li><a href="homepage.html" class="hover:text-blue-500">Home</a></li>
+                <li><a href="Signin.html" class="hover:text-blue-500"><i class="fa-solid fa-user-plus"></i> Sign In</a></li>
+                <li><a href="Login.html" class="hover:text-blue-500"><i class="fa-solid fa-right-to-bracket"></i> Log In</a></li>
+                <li><a href="Payment.html" class="hover:text-blue-500">Payment</a></li>
+                <li>
+                    <details>
+                        <summary class="hover:text-blue-500">Others</summary>
+                        <ul class="bg-base-100 rounded-md p-2">
+                            <li><a href="http://localhost/php/feedback.php" class="hover:text-blue-500">FeedBack</a></li>
+                            <li><a href="Job.html" class="hover:text-blue-500">Job</a></li>
+                        </ul>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>  
+
+    <!-- Image Section with Adjusted Size -->
+    <div class="w-full h-[450px] bg-cover bg-center" style="background-image: url('NPS.png'); background-size: cover; background-position: center;">
+        <div class="flex justify-center items-center h-full bg-black bg-opacity-50">
+            <h1 class="text-4xl font-semibold text-white">Bangladesh National Portal System</h1>
+        </div>
+    </div>
+
+    <!-- Department Section -->
+    <div class="text-center my-10">
+        <h2 class="text-4xl font-semibold">Departments</h2>
+        <p class="text-lg text-gray-600 mt-3">Explore the various government services</p>
+    </div>
+
+    <!-- Department Cards -->
+    <div class="w-full max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 px-6">
+        <!-- Agriculture Card -->
+        <div class="card bg-base-100 shadow-xl">
+            <figure class="w-full h-48">
+                <img src="agri.jpg" alt="Agriculture" class="object-cover w-full h-full rounded-t-lg">
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title text-xl font-semibold">Agriculture</h2>
+                <div class="card-actions justify-end">
+                    <button class="btn bg-yellow-200 hover:bg-yellow-300"><a href="Agri.html">View</a></button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fish Card -->
+        <div class="card bg-base-100 shadow-xl">
+            <figure class="w-full h-48">
+                <img src="Fish.jpg" alt="Fish" class="object-cover w-full h-full rounded-t-lg">
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title text-xl font-semibold">Fish</h2>
+                <div class="card-actions justify-end">
+                    <button class="btn bg-yellow-200 hover:bg-yellow-300"><a href="Fish.html">View</a></button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tax Card -->
+        <div class="card bg-base-100 shadow-xl">
+            <figure class="w-full h-48">
+                <img src="Tax.jpg" alt="Tax" class="object-cover w-full h-full rounded-t-lg">
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title text-xl font-semibold">Tax</h2>
+                <div class="card-actions justify-end">
+                    <button class="btn bg-yellow-200 hover:bg-yellow-300"><a href="Tax.html">View</a></button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ticket Card -->
+        <div class="card bg-base-100 shadow-xl">
+            <figure class="w-full h-48">
+                <img src="Ticket.png" alt="Ticket" class="object-cover w-full h-full rounded-t-lg">
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title text-xl font-semibold">Ticket</h2>
+                <div class="card-actions justify-end">
+                    <button class="btn bg-yellow-200 hover:bg-yellow-300"><a href="Ticket.html">View</a></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

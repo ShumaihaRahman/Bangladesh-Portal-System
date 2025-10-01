@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Options</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body >
+  <div class="navbar bg-base-100 bg-opacity-80">
+    <div class="flex-1">
+        <a href="Home.html" class="btn btn-ghost text-xl">National Portal System</a>
+    </div>
+    <div class="flex-none">
+        <ul class="menu menu-horizontal px-1">
+            <li><a href="Home.html" >Home</a></li>
+            <li><a href="Signin.html"><i class="fa-solid fa-user-plus"></i> Sign In</a></li>
+            <li><a href="Login.html"><i class="fa-solid fa-right-to-bracket"></i> Log In</a></li>
+            <li>
+                <div> <a href="Payment.html">Payment</a></div>
+            </li>
+            <li>
+                <details>
+                    <summary>Others</summary>
+                    <ul class="bg-base-100 rounded-t-none p-2">
+                        <li><a href="Feedback.php">FeedBack</a></li>
+                        <li><a href="Job.html">Job</a></li>
+                    </ul>
+                </details>
+            </li>
+        </ul>
+    </div>
+</div>
+
+
+
+
+<div class="bg-gray-100">
+    <div class="min-h-screen flex flex-col items-center justify-center py-10">
+        <h2 class="text-3xl font-bold mb-8 text-gray-900">Choose Your Payment Method</h2>
+
+        <section class="flex gap-8">
+            <!-- Bkash Card -->
+            <div class="w-64 shadow-xl rounded-lg bg-white overflow-hidden">
+                <figure class="px-10 pt-10">
+                    <img src="bkash.png" alt="Pay with Bkash" class="rounded-xl max-h-32 object-contain mx-auto" />
+                </figure>
+                <div class="card-body items-center text-center">
+                    <h2 class="card-title text-lg font-semibold text-gray-800">Bkash</h2>
+                    <p class="text-gray-600 mb-4">Secure payment with Bkash</p>
+                    <div class="card-actions">
+                        <a href="https://www.bkash.com/en/products-services/payment" class="btn btn-primary w-full text-white hover:bg-blue-600 transition duration-300">Payment</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nagad Card -->
+            <div class="w-64 shadow-xl rounded-lg bg-white overflow-hidden">
+                <figure class="px-10 pt-10">
+                    <img src="nagad.png" alt="Pay with Nagad" class="rounded-xl max-h-32 object-contain mx-auto" />
+                </figure>
+                <div class="card-body items-center text-center">
+                    <h2 class="card-title text-lg font-semibold text-gray-800">Nagad</h2>
+                    <p class="text-gray-600 mb-4">Create a secure payment with Nagad</p>
+                    <div class="card-actions">
+                        <button class="btn btn-primary w-full text-white hover:bg-blue-600 transition duration-300">Create Payment</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="mt-8">
+            <a href="Home.html" class="text-blue-500 hover:underline text-lg">Back to Home</a>
+        </div>
+    </div>
+  </div>
+</body>
+</html>

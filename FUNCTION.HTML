@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .form-header {
+            background-color: #02A8A8;
+            padding: 10px;
+            color: white;
+            text-align: center;
+            font-weight: bold;
+            border-radius: 8px 8px 0 0;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        .form-group input, 
+        .form-group select {
+            width: 100%;
+            padding: 8px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .form-group input[type="submit"] {
+            background-color: #0284A8;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        .form-group input[type="submit"]:hover {
+            background-color: #026F8A;
+        }
+        .captcha {
+            display: flex;
+            align-items: center;
+        }
+        .captcha img {
+            margin-left: 10px;
+        }
+        .form-footer {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 12px;
+        }
+    </style>
+    <script>
+        const districts = {
+            "Dhaka": [
+                { name: "Dhaka Sadar", subDistricts: ["Savar", "Keraniganj", "Dhamrai", "Tongi", "Nawabganj"] },
+            ],
+            "Chittagong": [
+                { name: "Chittagong Sadar", subDistricts: ["Fatikchhari", "Anwara", "Patiya", "Sitakunda"] },
+            ],
+            "Khulna": [
+                { name: "Khulna Sadar", subDistricts: ["Bagerhat", "Dacope"] },
+            ],
+            "Barisal": [
+                { name: "Barisal Sadar", subDistricts: ["Barguna", "Bhola"] },
+            ],
+            "Sylhet": [
+                { name: "Sylhet Sadar", subDistricts: ["Habiganj", "Moulvibazar", "Sunamganj"] },
+            ],
+            "Rajshahi": [
+                { name: "Rajshahi", subDistricts: ["Bogura", "Natore"] },
+            ],
+            "Rangpur": [
+                { name: "Rangpur", subDistricts: ["Dinajpur", "Kurigram"] },
+            ],
+            "Mymensingh": [
+                { name: "Mymensingh", subDistricts: ["Jamalpur", "Netrokona"] },
+            ]
+        };
+
+        function updateDistricts() {
+            const divisionSelect = document.getElementById("division");
+            const districtSelect = document.getElementById("district");
+            const subDistrictSelect = document.getElementById("sub_district");
+
+            const selectedDivision = divisionSelect.value;
+
+            // Clear previous options
+            districtSelect.innerHTML = "<option value=''>Select District</option>";
+            subDistrictSelect.innerHTML = "<option value=''>Select Sub-district</option>";
+
+            if (selectedDivision) {
+                const availableDistricts = districts[selectedDivision];
+                availableDistricts.forEach(district => {
+                    const option = document.createElement("option");
+                    option.value = district.name.toLowerCase().replace(/\s+/g, '_');
+                    option.textContent = district.name;
+                    districtSelect.appendChild(option);
+                });
+            }
+        }
+
+        function updateSubDistricts() {
+            const districtSelect = document.getElementById("district");
+            const subDistrictSelect = document.getElementById("sub_district");
+            const selectedDistrict = districtSelect.value;
+
+            // Clear previous options
+            subDistrictSelect.innerHTML = "<option value=''>Select Sub-district</option>";
+
+            if (selectedDistrict) {
+                const divisionSelect = document.getElementById("division");
+                const availableDistricts = districts[divisionSelect.value];
+                const district = availableDistricts.find(d => d.name.toLowerCase().replace(/\s+/g, '_') === selectedDistrict);
+
+                if (district) {
+                    district.subDistricts.forEach(subDistrict => {
+                        const option = document.createElement("option");
+                        option.value = subDistrict.toLowerCase().replace(/\s+/g, '_');
+                        option.textContent = subDistrict;
+                        subDistrictSelect.appendChild(option);
+                    });
+                }
+            }
+        }
+    </script>
+</head>
+<body>
+
+<div class="container">
+    <div class="form-header">
+        Application Form for Government Office/College/School Website
+    </div>
+
+    <form action="#" method="POST" enctype="multipart/form-data">
+        <div class="form-group">
+            <label for="office_type">Office Category: *</label>
+            <select id="office_type" name="office_type" required>
+                <option value="gov_office">Government Office</option>
+                <option value="gov_college">Government College</option>
+                <option value="gov_school">Government School</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="division">Division: *</label>
+            <select id="division" name="division" required onchange="updateDistricts()">
+                <option value="">Select Division</option>
+                <option value="Dhaka">Dhaka</option>
+                <option value="Chittagong">Chittagong</option>
+                <option value="Khulna">Khulna</option>
+                <option value="Barisal">Barisal</option>
+                <option value="Sylhet">Sylhet</option>
+                <option value="Rajshahi">Rajshahi</option>
+                <option value="Rangpur">Rangpur</option>
+                <option value="Mymensingh">Mymensingh</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="district">District: *</label>
+            <select id="district" name="district" required onchange="updateSubDistricts()">
+                <option value="">Select District</option>
+                <!-- Options will be dynamically populated -->
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="sub_district">Sub-district: *</label>
+            <select id="sub_district" name="sub_district" required>
+                <option value="">Select Sub-district</option>
+                <!-- Options will be dynamically populated -->
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="office_name_en">Office Name (English): *</label>
+            <input type="text" id="office_name_en" name="office_name_en" required>
+        </div>
+
+        <div class="form-group">
+            <label for="domain">Proposed Domain: *</label>
+            <input type="url" id="domain" name="domain" placeholder="without http/https" required>
+        </div>
+
+        <div class="form-group">
+            <label for="official_letter">Official Letter (.pdf Only): *</label>
+            <input type="file" id="official_letter" name="official_letter" accept=".pdf" required>
+        </div>
+
+        <div class="form-group">
+            <label for="contact_email">Email: *</label>
+            <input type="email" id="contact_email" name="contact_email" required>
+        </div>
+
+        <div class="form-group captcha">
+            <label for="captcha">Captcha:</label>
+            <input type="text" id="captcha" name="captcha" required>
+            <img src="captcha.png" alt="Captcha">
+        </div>
+
+        <div class="form-group">
+            <input type="submit" value="Submit">
+        </div>
+    </form>
+
+    <div class="form-footer">
+        Developed By Shumaiha Rahman
+    </div>
+</div>
+
+</body>
+</html>
